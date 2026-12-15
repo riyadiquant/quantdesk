@@ -26,7 +26,7 @@
 
 ---
 
-## Direct Downloads (v3.2.0)
+## Direct Downloads (v3.3.0)
 
 | Application | Platform | Direct Download | Role |
 | :--- | :--- | :--- | :--- |
@@ -56,11 +56,12 @@
 
 ### 1. Unified Multi-Account MT5 Monitoring (Zero Cloud Server Cost)
 - Monitor unlimited **Standard** and **Portable** MetaTrader 5 terminals from a single dashboard on Windows and Android.
-- Automatic multi-route transport failover: **Local Wi-Fi LAN → Direct LAN → Tailscale → Cloudflare Quick Tunnel**.
+- Automatic multi-route transport failover: **Local Wi-Fi LAN → Direct LAN → Cloudflare Tunnel (HTTP/2 Quick Tunnel or Named Tunnel)**.
 - **Permanent 1-Time Pairing:** Pair Android via **Connect QR Code** or **Encrypted Link (`qdesk://v1....`)**, and pair Windows Client via AES-256-GCM encrypted link.
+- **Official Verified Downloads:** Download links in the Server QR modal are strictly locked to official Riyadiquant routes (`Cloudflare Tunnel /download`, `GitHub 24/7`, `Wi-Fi LAN`).
 
-### 2. Institutional Multi-Timeframe Analytics & Native PDF Reports
-- **4-Mode Primary Interactive Chart** on a true time-proportional X-axis:
+### 2. Institutional Apache ECharts Analytics & Native PDF Reports
+- **4-Mode Interactive ECharts Workspace** on a true time-proportional X-axis with hover crosshairs, zoomable timelines, and live Dark/Light theme synchronization:
   - `Balance & Equity` (real separate live equity vs balance curves)
   - `Growth %`
   - `Profit ($)`
@@ -70,14 +71,16 @@
 - **Deep Breakdowns:** Monthly Gain (%) bar chart, Hourly (00–23) & Daily (Mon–Sun) P/L, Long vs Short head-to-head metrics, per-instrument Profit Factor & curves, Deposits/Withdrawals, Swaps/Commissions, Average Hold Duration, and EA vs Manual split.
 - **Instant Native Vector PDF Export:** Zero browser dependencies — saves crisp A4 PDF reports directly to `Documents` (Windows) or `Downloads` (Android).
 
-### 3. QuantDesk Public Ledger (Privacy-Controlled Report Sharing)
-- Share any individual MT5 account via a clean, responsive public portfolio link (`/r/<slug>`).
+### 3. QuantDesk Public Ledger (Institutional Privacy-Controlled Sharing)
+- Share any individual MT5 account via an institutional, responsive public portfolio page (`/r/<slug>`) powered by self-hosted Apache ECharts (zero external CDN dependency).
+- **Full Dashboard Layout:** Account Info & Key Stats sidebar, 4-tab Interactive Chart (`Balance & Equity`, `Growth %`, `Profit`, `Drawdown %`) across 6 timeframes, Performance Periods table, Monthly Gain (%) bar chart, 5-tab Advanced Statistics (`Summary`, `Hourly`, `Daily`, `Instruments`, `Risk & Drawdown`), and tabbed Trading Activity (`Open Positions`, `Pending Orders`, `Trade History`).
 - **Configurable Update Schedule:** `Auto every 1 Hour`, `Auto every 6 Hours`, `Auto every 24 Hours`, or `Manual Only (on button click)`.
 - **Granular Public / Private Controls:** Hide dollar amounts (Balance, Equity, Profit, Deposits/Withdrawals) to show **Gain % & Drawdown % only**, mask account numbers, broker/server, lot sizes, symbols, open positions, pending orders, or deal history.
 
-### 4. Connected Device Audit & Granular Permissions
+### 4. Connected Device Audit, Granular Permissions & Notification Ping Test
 - View every Windows Client and Android device connected to your Server with device name, app type, IP address, and online status.
 - Toggle per-device permissions in real time: **Server Access (Master Block)**, **Close Orders**, **Close All**, **Algo Control (EA)**, **Launch MT5**, and **Close MT5**.
+- **Live Notification Ping Test:** Verify real-time Android alert delivery anytime with a 1-click **Ping Notification** button from QuantDesk Server or **Test Notification Ping** directly inside QuantDesk Mobile.
 
 ### 5. MT5 Installer, Auto-Portable Creator & 1-Click Auto-Setup
 - Launch the official Exness MT5 partner portal or install MetaTrader 5 Standard directly.
