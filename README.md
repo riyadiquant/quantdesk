@@ -1,0 +1,110 @@
+<p align="center">
+  <img src="docs/icon-family.png" alt="QuantDesk Suite Brand Icons" width="460" />
+</p>
+
+<h1 align="center">QuantDesk Suite</h1>
+
+<p align="center">
+  <strong>Multi-Account MetaTrader 5 Monitoring, Remote Execution &amp; Verified Public Ledger Ecosystem</strong><br/>
+  Built by <strong>Riyadiquant Software</strong> · Zero Cloud Hosting Fees · End-to-End AES-256-GCM Encrypted Pairing
+</p>
+
+<p align="center">
+  <a href="https://github.com/riyadiquant/quantdesk/releases/latest">
+    <img src="https://img.shields.io/github/v/release/riyadiquant/quantdesk?style=for-the-badge&color=D9AE5F&label=Latest%20Release" alt="Latest Release" />
+  </a>
+  <a href="https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Mobile.apk">
+    <img src="https://img.shields.io/badge/Android-Download%20APK-24C98D?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
+  </a>
+  <a href="https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Client-Setup.exe">
+    <img src="https://img.shields.io/badge/Windows%20Client-Download%20EXE-1D4ED8?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Client" />
+  </a>
+  <a href="https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Server-Setup.exe">
+    <img src="https://img.shields.io/badge/Windows%20Server-Download%20EXE-111418?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Server" />
+  </a>
+</p>
+
+---
+
+## Direct Downloads (v3.2.0)
+
+| Application | Platform | Direct Download | Role |
+| :--- | :--- | :--- | :--- |
+| **QuantDesk Server** | Windows 10 / 11 (x64) | [QuantDesk-Server-Setup.exe](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Server-Setup.exe) | Host node installed on your MT5 PC/VPS |
+| **QuantDesk Client** | Windows 10 / 11 (x64) | [QuantDesk-Client-Setup.exe](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Client-Setup.exe) | Lightweight remote monitoring desk for another PC |
+| **QuantDesk Mobile** | Android 8.0+ | [QuantDesk-Mobile.apk](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Mobile.apk) | Native Android monitoring app + 6 home-screen widgets |
+
+> **Built-in Auto-Updates:** All three apps check GitHub Releases automatically (`riyadiquant/quantdesk`) with zero login required.
+
+---
+
+## Visual Overview
+
+### Desktop Monitoring Desk — Obsidian Desk (Dark) & Swiss Ledger (Light)
+<p align="center">
+  <img src="docs/preview-desktop.jpg" alt="QuantDesk Desktop Interface" width="880" />
+</p>
+
+### Native Android App & 6 Home-Screen Widgets
+<p align="center">
+  <img src="docs/preview-android-widgets.jpg" alt="QuantDesk Android App and Widgets" width="880" />
+</p>
+
+---
+
+## Key Capabilities
+
+### 1. Unified Multi-Account MT5 Monitoring (Zero Cloud Server Cost)
+- Monitor unlimited **Standard** and **Portable** MetaTrader 5 terminals from a single dashboard on Windows and Android.
+- Automatic multi-route transport failover: **Local Wi-Fi LAN → Direct LAN → Tailscale → Cloudflare Quick Tunnel**.
+- **Permanent 1-Time Pairing:** Pair Android via **Connect QR Code** or **Encrypted Link (`qdesk://v1....`)**, and pair Windows Client via AES-256-GCM encrypted link.
+
+### 2. Institutional Multi-Timeframe Analytics & Native PDF Reports
+- **4-Mode Primary Interactive Chart** on a true time-proportional X-axis:
+  - `Balance & Equity` (real separate live equity vs balance curves)
+  - `Growth %`
+  - `Profit ($)`
+  - `Drawdown %`
+- **Resampled Multi-Timeframe Windows:** `Hours` (6h / 5m), `Day` (24h / 30m), `Week` (7d / 3h), `Month` (30d / daily), `Year` (12m / weekly), and `All`.
+- **Performance by Period Table:** `Today`, `This Week`, `This Month`, `This Year` (Gain %, Net Profit, Trades, Win Rate).
+- **Deep Breakdowns:** Monthly Gain (%) bar chart, Hourly (00–23) & Daily (Mon–Sun) P/L, Long vs Short head-to-head metrics, per-instrument Profit Factor & curves, Deposits/Withdrawals, Swaps/Commissions, Average Hold Duration, and EA vs Manual split.
+- **Instant Native Vector PDF Export:** Zero browser dependencies — saves crisp A4 PDF reports directly to `Documents` (Windows) or `Downloads` (Android).
+
+### 3. QuantDesk Public Ledger (Privacy-Controlled Report Sharing)
+- Share any individual MT5 account via a clean, responsive public portfolio link (`/r/<slug>`).
+- **Configurable Update Schedule:** `Auto every 1 Hour`, `Auto every 6 Hours`, `Auto every 24 Hours`, or `Manual Only (on button click)`.
+- **Granular Public / Private Controls:** Hide dollar amounts (Balance, Equity, Profit, Deposits/Withdrawals) to show **Gain % & Drawdown % only**, mask account numbers, broker/server, lot sizes, symbols, open positions, pending orders, or deal history.
+
+### 4. Connected Device Audit & Granular Permissions
+- View every Windows Client and Android device connected to your Server with device name, app type, IP address, and online status.
+- Toggle per-device permissions in real time: **Server Access (Master Block)**, **Close Orders**, **Close All**, **Algo Control (EA)**, **Launch MT5**, and **Close MT5**.
+
+### 5. MT5 Installer, Auto-Portable Creator & 1-Click Auto-Setup
+- Launch the official Exness MT5 partner portal or install MetaTrader 5 Standard directly.
+- Clone any installed MT5 into a clean **Portable** multi-account instance with `/portable` shortcut and pre-installed bridge service.
+- Rename terminal labels in place at any time.
+
+---
+
+## Quick Setup Guide (3 Minutes)
+
+1. **Install & Open QuantDesk Server** on the Windows PC/VPS running your MetaTrader 5 terminals.
+2. Open the **Auto-Setup & Guide** tab and click **Run Auto-Setup for All MT5** — this detects all Standard & Portable MT5 folders and installs `Quantdesk-MT5 Monitor bridge.ex5`.
+3. Inside each MetaTrader 5 terminal (one-time step):
+   - Press **`Ctrl + N`** to open **Navigator**
+   - Expand **Services**
+   - Right-click **`Quantdesk-MT5 Monitor bridge`** and click **Start** (green play arrow appears)
+
+<p align="center">
+  <img src="docs/mt5-navigator-service.png" alt="MT5 Navigator Services Quantdesk-MT5 Monitor bridge" width="290" />
+</p>
+
+4. Click **Dual QR & Links** at the bottom-left of QuantDesk Server:
+   - Scan **Connect QR** from **QuantDesk Mobile**, or copy the encrypted **`qdesk://v1.`** link into **QuantDesk Client** / **QuantDesk Mobile**.
+
+---
+
+## License & Publisher
+
+Published by **Riyadiquant Software**.  
+This public repository hosts official releases, documentation, and auto-update assets for the QuantDesk Suite.
