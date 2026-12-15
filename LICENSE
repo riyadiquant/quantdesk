@@ -1,0 +1,38 @@
+QuantDesk Suite — End-User Freeware License Agreement
+Copyright (c) 2026 Riyadiquant Software. All rights reserved.
+
+1. GRANT OF LICENSE
+Riyadiquant Software grants you a free, revocable, non-exclusive, non-transferable
+license to download, install, and use the QuantDesk Suite binaries (QuantDesk Server,
+QuantDesk Client, and QuantDesk Mobile) solely for personal or internal MetaTrader 5
+account monitoring and portfolio reporting.
+
+2. RESTRICTIONS
+Except where expressly permitted by applicable law, you may NOT:
+- Copy, sell, rent, lease, sublicense, or redistribute the software or installers
+  under another brand or name without prior written permission from Riyadiquant Software.
+- Reverse-engineer, decompile, disassemble, or attempt to extract the source code
+  from any compiled binary or installer.
+- Remove or alter any copyright, trademark, or attribution notices.
+
+3. OWNERSHIP & TRADEMARKS
+All intellectual property rights in QuantDesk Suite belong exclusively to Riyadiquant
+Software. "MetaTrader 5", "MT5", and "MQL5" are registered trademarks of MetaQuotes
+Ltd. QuantDesk Suite is an independent software product and is not affiliated with,
+sponsored by, or endorsed by MetaQuotes Ltd. or any brokerage firm.
+
+4. TRADING & FINANCIAL RISK DISCLAIMER ("AS-IS")
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+UPTIME, OR ACCURACY OF DATA.
+
+Trading foreign exchange, CFDs, commodities, and financial instruments carries a high
+level of risk. Remote execution features (such as Close Position, Cancel Order, or
+Algo Trading toggles) depend on local PC uptime, MetaTrader 5 responsiveness, and
+network connectivity. In no event shall Riyadiquant Software be liable for any direct,
+indirect, incidental, or consequential financial or trading losses arising from the
+use or inability to use this software.
+
+5. THIRD-PARTY OPEN-SOURCE COMPONENTS
+This software incorporates third-party open-source libraries licensed under permissive
+MIT and Apache-2.0 licenses. Full notices are listed in THIRD_PARTY_NOTICES.md.

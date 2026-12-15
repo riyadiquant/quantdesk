@@ -107,7 +107,11 @@
 
 ---
 
-## License & Publisher
+## License, Disclaimers & Publisher
 
-Published by **Riyadiquant Software**.  
-This public repository hosts official releases, documentation, and auto-update assets for the QuantDesk Suite.
+- **Publisher:** **Riyadiquant Software** (`© 2026 All Rights Reserved`)
+- **License:** Proprietary Freeware — free to download and use; redistribution, rebranding, or reverse-engineering is prohibited without written permission. See [LICENSE](LICENSE) for full terms and the trading risk disclaimer.
+- **Open-Source Attributions:** QuantDesk uses permissively licensed MIT / Apache-2.0 components (Tauri, Rust, React, Apache ECharts, MPAndroidChart, ZXing, `cloudflared`). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- **Trademark Notice:** *MetaTrader 5 (MT5)* and *MQL5* are trademarks of MetaQuotes Ltd. QuantDesk Suite is an independent software product by Riyadiquant Software and is not affiliated with or endorsed by MetaQuotes Ltd.
+
+> This public repository hosts official release installers, documentation, and auto-update metadata for the QuantDesk Suite. Source code is proprietary and maintained privately.
