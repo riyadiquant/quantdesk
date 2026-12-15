@@ -26,7 +26,7 @@
 
 ---
 
-## Direct Downloads (v3.3.0)
+## Direct Downloads (v3.4.0)
 
 | Application | Platform | Direct Download | Role |
 | :--- | :--- | :--- | :--- |
@@ -56,9 +56,10 @@
 
 ### 1. Unified Multi-Account MT5 Monitoring (Zero Cloud Server Cost)
 - Monitor unlimited **Standard** and **Portable** MetaTrader 5 terminals from a single dashboard on Windows and Android.
-- Automatic multi-route transport failover: **Local Wi-Fi LAN → Direct LAN → Cloudflare Tunnel (HTTP/2 Quick Tunnel or Named Tunnel)**.
+- Automatic multi-route transport failover: **Local Wi-Fi LAN → Direct LAN → Tailscale VPN (WireGuard P2P) → Tailscale Funnel (Permanent HTTPS) / Cloudflare Named Tunnel**.
+- **Tailscale + Custom Subdomain ($0/mo):** Set your own subdomain (e.g. `https://riyadiquant.<tailnet>.ts.net`) and enable **Tailscale Funnel** directly from QuantDesk Server — legal, unlimited private VPN access and permanent HTTPS Public Ledger with zero monthly hosting fees or domain purchases required.
 - **Permanent 1-Time Pairing:** Pair Android via **Connect QR Code** or **Encrypted Link (`qdesk://v1....`)**, and pair Windows Client via AES-256-GCM encrypted link.
-- **Official Verified Downloads:** Download links in the Server QR modal are strictly locked to official Riyadiquant routes (`Cloudflare Tunnel /download`, `GitHub 24/7`, `Wi-Fi LAN`).
+- **Official Verified Downloads:** Download links in the Server QR modal are strictly locked to official Riyadiquant routes (`Tailscale Funnel HTTPS`, `GitHub 24/7`, `Tailscale VPN`, `Wi-Fi LAN`).
 
 ### 2. Institutional Apache ECharts Analytics & Native PDF Reports
 - **4-Mode Interactive ECharts Workspace** on a true time-proportional X-axis with hover crosshairs, zoomable timelines, and live Dark/Light theme synchronization:
@@ -72,7 +73,7 @@
 - **Instant Native Vector PDF Export:** Zero browser dependencies — saves crisp A4 PDF reports directly to `Documents` (Windows) or `Downloads` (Android).
 
 ### 3. QuantDesk Public Ledger (Institutional Privacy-Controlled Sharing)
-- Share any individual MT5 account via an institutional, responsive public portfolio page (`/r/<slug>`) powered by self-hosted Apache ECharts (zero external CDN dependency).
+- Share any individual MT5 account via an institutional, responsive public portfolio page with your own **Custom Subdomain & Custom URL Slug** (`https://<your-name>.<tailnet>.ts.net/r/<your-slug>`) powered by self-hosted Apache ECharts (zero external CDN dependency; visitors do NOT need Tailscale!).
 - **Full Dashboard Layout:** Account Info & Key Stats sidebar, 4-tab Interactive Chart (`Balance & Equity`, `Growth %`, `Profit`, `Drawdown %`) across 6 timeframes, Performance Periods table, Monthly Gain (%) bar chart, 5-tab Advanced Statistics (`Summary`, `Hourly`, `Daily`, `Instruments`, `Risk & Drawdown`), and tabbed Trading Activity (`Open Positions`, `Pending Orders`, `Trade History`).
 - **Configurable Update Schedule:** `Auto every 1 Hour`, `Auto every 6 Hours`, `Auto every 24 Hours`, or `Manual Only (on button click)`.
 - **Granular Public / Private Controls:** Hide dollar amounts (Balance, Equity, Profit, Deposits/Withdrawals) to show **Gain % & Drawdown % only**, mask account numbers, broker/server, lot sizes, symbols, open positions, pending orders, or deal history.
