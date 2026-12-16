@@ -45,6 +45,20 @@
 
 ## Visual Overview
 
+### Official Full-Feature Product Demo (v3.6.0 · 93s Narrated Walkthrough)
+
+<p align="center">
+  <a href="https://github.com/riyadiquant/quantdesk/releases/download/v3.6.0/QuantDesk-v3.6.0-Demo-Reels.mp4">
+    <img src="docs/demo-preview.gif" alt="QuantDesk Suite v3.6.0 Animated Demo Preview" width="320" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/riyadiquant/quantdesk/releases/download/v3.6.0/QuantDesk-v3.6.0-Demo-Reels.mp4">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20Watch%20Full%20Narrated%20HD%20Demo-1080x1920%2060fps%20MP4-D9AE5F?style=for-the-badge&logo=youtube&logoColor=120E05" alt="Watch Full Narrated HD Demo MP4" />
+  </a>
+</p>
+
 ### Desktop Monitoring Desk — Obsidian Desk (Dark) & Swiss Ledger (Light)
 <p align="center">
   <img src="docs/preview-desktop.jpg" alt="QuantDesk Desktop Interface" width="880" />
