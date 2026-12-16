@@ -26,15 +26,18 @@
 
 ---
 
-## Direct Downloads (v3.5.0)
+## Direct Downloads (v3.6.0 — Universal Cross-Platform Edition)
 
-| Application | Platform | Direct Download | Role |
+| Application | Platform | Direct Download / Access | Role |
 | :--- | :--- | :--- | :--- |
 | **QuantDesk Server** | Windows 10 / 11 (x64) | [QuantDesk-Server-Setup.exe](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Server-Setup.exe) | Host node installed on your MT5 PC/VPS |
-| **QuantDesk Client** | Windows 10 / 11 (x64) | [QuantDesk-Client-Setup.exe](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Client-Setup.exe) | Lightweight remote monitoring desk for another PC |
-| **QuantDesk Mobile** | Android 8.0+ | [QuantDesk-Mobile.apk](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Mobile.apk) | Native Android monitoring app + 6 home-screen widgets |
+| **QuantDesk Client** | Windows 10 / 11 (x64) | [QuantDesk-Client-Setup.exe](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Client-Setup.exe) | Lightweight native remote desk for Windows |
+| **QuantDesk Mobile** | Android 8.0+ | [QuantDesk-Mobile.apk](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Mobile.apk) | Native Android app + 6 home-screen widgets |
+| **QuantDesk Web Client** | Any OS / Browser (macOS, Linux, Windows, iPad) | Built into Server at `/web/` | Full desktop UI in any browser — zero install |
+| **QuantDesk iOS** | iPhone / iPad (iOS 15+ Safari) | Built into Server at `/ios` | 2-tap Home Screen PWA — no App Store required |
+| **QuantDesk macOS & Linux** | macOS (.dmg) · Linux (.AppImage / .deb) | [GitHub Releases](https://github.com/riyadiquant/quantdesk/releases/latest) | Native macOS Client, Linux Client & Linux Wine-MT5 Server |
 
-> **Built-in Auto-Updates:** All three apps check GitHub Releases automatically (`riyadiquant/quantdesk`) with zero login required.
+> **Built-in Auto-Updates:** All desktop and mobile apps check GitHub Releases automatically (`riyadiquant/quantdesk`) with zero login required.
 
 ---
 
