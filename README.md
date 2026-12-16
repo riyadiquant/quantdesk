@@ -31,11 +31,13 @@
 | Application | Platform | Direct Download / Access | Role |
 | :--- | :--- | :--- | :--- |
 | **QuantDesk Server** | Windows 10 / 11 (x64) | [QuantDesk-Server-Setup.exe](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Server-Setup.exe) | Host node installed on your MT5 PC/VPS |
+| **QuantDesk Server** | Linux (x64 · Wine-MT5) | [AppImage](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Server-Linux-x64.AppImage) · [.deb](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Server-Linux-x64.deb) | Native Linux host node for Wine-MT5 VPS/desktops |
 | **QuantDesk Client** | Windows 10 / 11 (x64) | [QuantDesk-Client-Setup.exe](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Client-Setup.exe) | Lightweight native remote desk for Windows |
+| **QuantDesk Client** | macOS 12+ (Apple Silicon & Intel) | [QuantDesk-Client-macOS-Universal.dmg](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Client-macOS-Universal.dmg) | Universal native macOS remote monitoring desk |
+| **QuantDesk Client** | Linux (x64) | [AppImage](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Client-Linux-x64.AppImage) · [.deb](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Client-Linux-x64.deb) | Native Linux remote monitoring desk |
 | **QuantDesk Mobile** | Android 8.0+ | [QuantDesk-Mobile.apk](https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Mobile.apk) | Native Android app + 6 home-screen widgets |
 | **QuantDesk Web Client** | Any OS / Browser (macOS, Linux, Windows, iPad) | Built into Server at `/web/` | Full desktop UI in any browser — zero install |
 | **QuantDesk iOS** | iPhone / iPad (iOS 15+ Safari) | Built into Server at `/ios` | 2-tap Home Screen PWA — no App Store required |
-| **QuantDesk macOS & Linux** | macOS (.dmg) · Linux (.AppImage / .deb) | [GitHub Releases](https://github.com/riyadiquant/quantdesk/releases/latest) | Native macOS Client, Linux Client & Linux Wine-MT5 Server |
 
 > **Built-in Auto-Updates:** All desktop and mobile apps check GitHub Releases automatically (`riyadiquant/quantdesk`) with zero login required.
 
