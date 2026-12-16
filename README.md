@@ -26,7 +26,7 @@
 
 ---
 
-## Direct Downloads (v3.4.5)
+## Direct Downloads (v3.5.0)
 
 | Application | Platform | Direct Download | Role |
 | :--- | :--- | :--- | :--- |
