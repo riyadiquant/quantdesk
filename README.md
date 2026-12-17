@@ -9,14 +9,24 @@
   Built by <strong>Riyadiquant Software</strong> · Zero Cloud Hosting Fees · End-to-End AES-256-GCM Encrypted Pairing
 </p>
 
-> [!WARNING]
-> **Scheduled Maintenance — Release Upgrade in Progress**
-> Public installers are temporarily offline while we finalize and verify **QuantDesk Suite v3.7.0**. Please check back shortly — all official Windows, macOS, Linux, and Android installers will return once maintenance is complete.
-> For assistance, contact **Riyadiquant Software** on [WhatsApp (+62 896-0220-9814)](https://wa.me/6289602209814).
+<p align="center">
+  <a href="https://github.com/riyadiquant/quantdesk/releases/latest">
+    <img src="https://img.shields.io/github/v/release/riyadiquant/quantdesk?style=for-the-badge&color=D9AE5F&label=Latest%20Release" alt="Latest Release" />
+  </a>
+  <a href="https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Mobile.apk">
+    <img src="https://img.shields.io/badge/Android-Download%20APK-24C98D?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
+  </a>
+  <a href="https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Client-Setup.exe">
+    <img src="https://img.shields.io/badge/Windows%20Client-Download%20EXE-1D4ED8?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Client" />
+  </a>
+  <a href="https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Server-Setup.exe">
+    <img src="https://img.shields.io/badge/Windows%20Server-Download%20EXE-111418?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Server" />
+  </a>
+</p>
 
 ---
 
-## Direct Downloads (Temporarily Under Maintenance)
+## Direct Downloads (v3.7.0 — Universal Cross-Platform & Premium Licensing)
 
 | Application | Platform | Direct Download / Access | Role |
 | :--- | :--- | :--- | :--- |
@@ -35,16 +45,16 @@
 
 ## Visual Overview
 
-### Official Full-Feature Product Demo (v3.6.0 · 93s Narrated Walkthrough)
+### Official Full-Feature Product Demo (93s Narrated Walkthrough)
 
 <p align="center">
-  <a href="https://github.com/riyadiquant/quantdesk/releases/download/v3.6.0/QuantDesk-v3.6.0-Demo-Reels.mp4">
-    <img src="docs/demo-preview.gif" alt="QuantDesk Suite v3.6.0 Animated Demo Preview" width="320" />
+  <a href="https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Demo-Reels.mp4">
+    <img src="docs/demo-preview.gif" alt="QuantDesk Suite Animated Demo Preview" width="320" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/riyadiquant/quantdesk/releases/download/v3.6.0/QuantDesk-v3.6.0-Demo-Reels.mp4">
+  <a href="https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Demo-Reels.mp4">
     <img src="https://img.shields.io/badge/%E2%96%B6%20Watch%20Full%20Narrated%20HD%20Demo-1080x1920%2060fps%20MP4-D9AE5F?style=for-the-badge&logo=youtube&logoColor=120E05" alt="Watch Full Narrated HD Demo MP4" />
   </a>
 </p>
@@ -117,10 +127,23 @@
 
 ---
 
+## Plans & Licensing (Per Server Device)
+
+| Plan | Price | MT5 Terminal Folders | Activation |
+| :--- | :--- | :--- | :--- |
+| **Free Tier** | **$0** (Forever) | Up to **2 MT5 folders** per Server PC | Instant — zero sign-up required |
+| **Premium Annual** | **$500 USD / year** | **Unlimited MT5 folders** (365 days) | 24/7 Automated USDT On-Chain Verification (TRC20 · Plasma $0 Fee · BEP20) |
+| **Premium Lifetime** | **$1,000 USD** (One-Time) | **Unlimited MT5 folders FOREVER** | 24/7 Automated USDT On-Chain Verification (TRC20 · Plasma $0 Fee · BEP20) |
+
+- Upgrade directly inside **QuantDesk Server → Riyadiquant Software** tab with instant Ed25519 cryptographic activation.
+- Need assistance or an alternative payment method? Contact **Riyadiquant Software** via [WhatsApp (+62 896-0220-9814)](https://wa.me/6289602209814).
+
+---
+
 ## License, Disclaimers & Publisher
 
 - **Publisher:** **Riyadiquant Software** (`© 2026 All Rights Reserved`)
-- **License:** Proprietary Freeware — free to download and use; redistribution, rebranding, or reverse-engineering is prohibited without written permission. See [LICENSE](LICENSE) for full terms and the trading risk disclaimer.
+- **License:** Proprietary Software — Free Tier includes up to 2 MT5 terminal folders per Server device; Premium Annual and Lifetime licenses unlock unlimited MT5 folders per device. Redistribution, rebranding, or reverse-engineering is prohibited without written permission. See [LICENSE](LICENSE) for full terms and the trading risk disclaimer.
 - **Open-Source Attributions:** QuantDesk uses permissively licensed MIT / Apache-2.0 components (Tauri, Rust, React, Apache ECharts, MPAndroidChart, ZXing, `cloudflared`). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - **Trademark Notice:** *MetaTrader 5 (MT5)* and *MQL5* are trademarks of MetaQuotes Ltd. QuantDesk Suite is an independent software product by Riyadiquant Software and is not affiliated with or endorsed by MetaQuotes Ltd.
 
