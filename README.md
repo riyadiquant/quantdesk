@@ -103,7 +103,7 @@
 - **Live Notification Ping Test:** Verify real-time Android alert delivery anytime with a 1-click **Ping Notification** button from QuantDesk Server or **Test Notification Ping** directly inside QuantDesk Mobile.
 
 ### 5. MT5 Installer, Auto-Portable Creator & 1-Click Auto-Setup
-- Launch the official Exness MT5 partner portal or install MetaTrader 5 Standard directly.
+- Connect any existing Standard or Portable MetaTrader 5 installation on your Windows/Linux PC, or launch the built-in setup downloader.
 - Clone any installed MT5 into a clean **Portable** multi-account instance with `/portable` shortcut and pre-installed bridge service.
 - Rename terminal labels in place at any time.
 
@@ -140,11 +140,16 @@
 
 ---
 
-## License, Disclaimers & Publisher
+## License, Privacy, Terms & Risk Disclaimers
 
-- **Publisher:** **Riyadiquant Software** (`© 2026 All Rights Reserved`)
-- **License:** Proprietary Software — Free Tier includes up to 2 MT5 terminal folders per Server device; Premium Annual and Lifetime licenses unlock unlimited MT5 folders per device. Redistribution, rebranding, or reverse-engineering is prohibited without written permission. See [LICENSE](LICENSE) for full terms and the trading risk disclaimer.
-- **Open-Source Attributions:** QuantDesk uses permissively licensed MIT / Apache-2.0 components (Tauri, Rust, React, Apache ECharts, MPAndroidChart, ZXing, `cloudflared`). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-- **Trademark Notice:** *MetaTrader 5 (MT5)* and *MQL5* are trademarks of MetaQuotes Ltd. QuantDesk Suite is an independent software product by Riyadiquant Software and is not affiliated with or endorsed by MetaQuotes Ltd.
+- **Publisher:** **Riyadiquant Software** (`© 2026 All Rights Reserved`) · Contact: `riyadiquant@gmail.com` / [WhatsApp (+62 896-0220-9814)](https://wa.me/6289602209814)
+- **End-User License Agreement ([LICENSE](LICENSE)):** Proprietary Software — Free Tier permits up to 2 MT5 terminal folders per Server PC; Premium Annual ($500 USD) and Lifetime ($1,000 USD) licenses unlock unlimited MT5 folders per device (`Machine ID`). Redistribution, rebranding, license bypassing, or reverse-engineering is strictly prohibited.
+- **Terms of Use & Non-Custodial Notice ([TERMS.md](TERMS.md)):**
+  - **Software Tool Only:** QuantDesk Suite is strictly a local monitoring, analytics, and device-bridge tool. Riyadiquant Software is **NOT** a broker, financial advisor, investment manager, or fund custodian, never holds client funds, and provides zero trading signals or profit-generating Expert Advisors.
+  - **Provided "AS IS" — No Warranty & Zero Financial Liability:** QuantDesk Suite is provided **"AS IS" and "AS AVAILABLE"** without warranty of any kind (express or implied), including uptime, latency, or real-time accuracy. Leverage trading carries extreme risk of total capital loss; Riyadiquant Software is not liable for any trading losses, Margin Calls, missed executions, slippage, or VPS/network outages.
+  - **Compliance & Crypto Finality:** Verified USDT / digital license activations bound to a `Machine ID` are final and non-refundable. Users are solely responsible for broker selection and regulatory compliance in their own jurisdiction.
+- **Privacy & Telemetry Policy ([PRIVACY.md](PRIVACY.md)):** Your MT5 credentials, balances, and trade history **never leave your own PC/devices**. QuantDesk Server only sends minimal anonymous device-hash telemetry (`Machine ID` SHA-256, hostname, OS, app version, MT5 folder count) for per-device license verification, 24-hour anti-tamper checks, and anti-replay protection.
+- **Open-Source Attributions ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)):** Incorporates permissively licensed MIT / Apache-2.0 components (Tauri, Rust, React, Apache ECharts, MPAndroidChart, ZXing, `cloudflared`).
+- **Trademark Notice:** *MetaTrader 5 (MT5)* and *MQL5* are registered trademarks of MetaQuotes Ltd. QuantDesk Suite is an independent software product by Riyadiquant Software and is not affiliated with, sponsored by, or endorsed by MetaQuotes Ltd. or any brokerage firm.
 
-> This public repository hosts official release installers, documentation, and auto-update metadata for the QuantDesk Suite. Source code is proprietary and maintained privately.
+> This public repository hosts official release installers, legal disclosures, documentation, and auto-update metadata for QuantDesk Suite. Source code is proprietary and maintained privately.

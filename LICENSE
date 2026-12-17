@@ -1,38 +1,65 @@
-QuantDesk Suite — End-User Freeware License Agreement
+QuantDesk Suite — End-User License Agreement (EULA)
 Copyright (c) 2026 Riyadiquant Software. All rights reserved.
 
-1. GRANT OF LICENSE
-Riyadiquant Software grants you a free, revocable, non-exclusive, non-transferable
-license to download, install, and use the QuantDesk Suite binaries (QuantDesk Server,
-QuantDesk Client, and QuantDesk Mobile) solely for personal or internal MetaTrader 5
-account monitoring and portfolio reporting.
+IMPORTANT — READ CAREFULLY BEFORE DOWNLOADING OR USING THIS SOFTWARE.
+This End-User License Agreement ("EULA") governs your use of QuantDesk Suite
+(QuantDesk Server, QuantDesk Client, QuantDesk Web Client, QuantDesk iOS PWA,
+and QuantDesk Mobile) published by Riyadiquant Software. By installing or using
+the software, you agree to be bound by this EULA, TERMS.md, and PRIVACY.md.
+
+1. LICENSE TIERS & GRANT OF RIGHTS
+   (a) Free Tier: Riyadiquant Software grants you a free, revocable,
+       non-exclusive, non-transferable license to use QuantDesk Suite for up to
+       two (2) MetaTrader 5 terminal folders per Server device.
+   (b) Premium Tier (Annual or Lifetime): Upon valid payment and cryptographic
+       Ed25519 activation, Riyadiquant Software grants a non-exclusive,
+       non-transferable license bound strictly to one (1) Server device
+       (Machine ID) to monitor unlimited MetaTrader 5 terminal folders on that
+       device for 365 days (Annual) or the supported lifetime of the product
+       line (Lifetime).
 
 2. RESTRICTIONS
-Except where expressly permitted by applicable law, you may NOT:
-- Copy, sell, rent, lease, sublicense, or redistribute the software or installers
-  under another brand or name without prior written permission from Riyadiquant Software.
-- Reverse-engineer, decompile, disassemble, or attempt to extract the source code
-  from any compiled binary or installer.
-- Remove or alter any copyright, trademark, or attribution notices.
+   Except where expressly permitted by applicable law, you may NOT:
+   - Copy, sell, rent, lease, share, sublicense, or redistribute the software,
+     installers, or license keys under another brand or name without prior
+     written permission from Riyadiquant Software.
+   - Reverse-engineer, decompile, disassemble, patch, bypass licensing gates,
+     or attempt to extract source code from any compiled binary or installer.
+   - Remove or alter any copyright, trademark, or attribution notices.
 
-3. OWNERSHIP & TRADEMARKS
-All intellectual property rights in QuantDesk Suite belong exclusively to Riyadiquant
-Software. "MetaTrader 5", "MT5", and "MQL5" are registered trademarks of MetaQuotes
-Ltd. QuantDesk Suite is an independent software product and is not affiliated with,
-sponsored by, or endorsed by MetaQuotes Ltd. or any brokerage firm.
+3. TELEMETRY & REMOTE VERIFICATION
+   QuantDesk Server transmits minimal hardware-hash telemetry (Machine ID,
+   hostname, OS, version, MT5 folder count) to verify license authenticity and
+   enforces a 72-hour offline grace window. Riyadiquant Software may revoke
+   licenses involved in fraud, payment disputes, or binary tampering. Full
+   details are disclosed in PRIVACY.md.
 
-4. TRADING & FINANCIAL RISK DISCLAIMER ("AS-IS")
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
-INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
-UPTIME, OR ACCURACY OF DATA.
+4. NO FINANCIAL ADVICE & NON-CUSTODIAL POSITIONING
+   QuantDesk Suite is solely a local monitoring, analytics, and device-bridge
+   software tool. Riyadiquant Software is not a broker, financial advisor, or
+   fund manager, does not accept trading deposits, and does not provide trading
+   signals or automated trading guarantees. See TERMS.md for full disclosures.
 
-Trading foreign exchange, CFDs, commodities, and financial instruments carries a high
-level of risk. Remote execution features (such as Close Position, Cancel Order, or
-Algo Trading toggles) depend on local PC uptime, MetaTrader 5 responsiveness, and
-network connectivity. In no event shall Riyadiquant Software be liable for any direct,
-indirect, incidental, or consequential financial or trading losses arising from the
-use or inability to use this software.
+5. DISCLAIMER OF WARRANTIES ("AS-IS" / NO WARRANTY)
+   THE SOFTWARE IS PROVIDED "AS IS", WITH ALL FAULTS AND WITHOUT WARRANTY OF
+   ANY KIND, EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, UPTIME, REAL-TIME
+   ACCURACY, OR NON-INFRINGEMENT.
 
-5. THIRD-PARTY OPEN-SOURCE COMPONENTS
-This software incorporates third-party open-source libraries licensed under permissive
-MIT and Apache-2.0 licenses. Full notices are listed in THIRD_PARTY_NOTICES.md.
+6. LIMITATION OF LIABILITY
+   TRADING FOREX, CFDS, AND CRYPTOCURRENCIES CARRIES EXTREME RISK OF CAPITAL
+   LOSS. IN NO EVENT SHALL RIYADIQUANT SOFTWARE BE LIABLE FOR ANY TRADING
+   LOSSES, MARGIN CALLS, SLIPPAGE, FAILED EXECUTIONS, OR DIRECT, INDIRECT,
+   INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING FROM USE OR INABILITY
+   TO USE THIS SOFTWARE.
+
+7. OWNERSHIP & TRADEMARKS
+   All intellectual property rights belong exclusively to Riyadiquant Software.
+   "MetaTrader 5", "MT5", and "MQL5" are registered trademarks of MetaQuotes
+   Ltd. QuantDesk Suite is an independent software product and is not affiliated
+   with, sponsored by, or endorsed by MetaQuotes Ltd. or any brokerage firm.
+
+8. THIRD-PARTY OPEN-SOURCE COMPONENTS
+   This software incorporates third-party open-source libraries licensed under
+   permissive MIT and Apache-2.0 licenses. Full attributions are listed in
+   THIRD_PARTY_NOTICES.md.
