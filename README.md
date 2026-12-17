@@ -9,24 +9,14 @@
   Built by <strong>Riyadiquant Software</strong> · Zero Cloud Hosting Fees · End-to-End AES-256-GCM Encrypted Pairing
 </p>
 
-<p align="center">
-  <a href="https://github.com/riyadiquant/quantdesk/releases/latest">
-    <img src="https://img.shields.io/github/v/release/riyadiquant/quantdesk?style=for-the-badge&color=D9AE5F&label=Latest%20Release" alt="Latest Release" />
-  </a>
-  <a href="https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Mobile.apk">
-    <img src="https://img.shields.io/badge/Android-Download%20APK-24C98D?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
-  </a>
-  <a href="https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Client-Setup.exe">
-    <img src="https://img.shields.io/badge/Windows%20Client-Download%20EXE-1D4ED8?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Client" />
-  </a>
-  <a href="https://github.com/riyadiquant/quantdesk/releases/latest/download/QuantDesk-Server-Setup.exe">
-    <img src="https://img.shields.io/badge/Windows%20Server-Download%20EXE-111418?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Server" />
-  </a>
-</p>
+> [!WARNING]
+> **Scheduled Maintenance — Release Upgrade in Progress**
+> Public installers are temporarily offline while we finalize and verify **QuantDesk Suite v3.7.0**. Please check back shortly — all official Windows, macOS, Linux, and Android installers will return once maintenance is complete.
+> For assistance, contact **Riyadiquant Software** on [WhatsApp (+62 896-0220-9814)](https://wa.me/6289602209814).
 
 ---
 
-## Direct Downloads (v3.6.0 — Universal Cross-Platform Edition)
+## Direct Downloads (Temporarily Under Maintenance)
 
 | Application | Platform | Direct Download / Access | Role |
 | :--- | :--- | :--- | :--- |
